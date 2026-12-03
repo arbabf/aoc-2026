@@ -65,6 +65,7 @@ fn main() {
         }
     }
 
+    // this code double-counts squares so we divide our total by 2 to get the correct total
     count /= 2;
 
     println!("{count}");
